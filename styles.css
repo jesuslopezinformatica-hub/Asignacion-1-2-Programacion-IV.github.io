@@ -1,0 +1,55 @@
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#111;
+    font-family:Arial, sans-serif;
+}
+
+.boton-trailer{
+    background:#e50914;
+    color:white;
+    border:none;
+    padding:18px 40px;
+    font-size:22px;
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.boton-trailer:hover{
+
+    transform:scale(1.08);
+
+    text-shadow:
+        -3px 0 cyan,
+         3px 0 magenta;
+
+    animation:glitch .2s infinite;
+}
+
+@keyframes glitch{
+
+    0%{
+        transform:translate(0);
+    }
+
+    25%{
+        transform:translate(-2px,2px);
+    }
+
+    50%{
+        transform:translate(2px,-2px);
+    }
+
+    75%{
+        transform:translate(-2px,-2px);
+    }
+
+    100%{
+        transform:translate(2px,2px);
+    }
+
+}
